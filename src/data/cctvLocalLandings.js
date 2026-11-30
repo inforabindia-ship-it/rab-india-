@@ -62,12 +62,12 @@ export const CCTV_LOCAL_LANDINGS = [
   city({
     route: "cctv-solutions-chandigarh",
     locationSlug: "chandigarh",
-    metaTitle: "CCTV Solutions in Chandigarh | RAB INDIA",
+    metaTitle: "CCTV Dealer in Chandigarh | Camera Supplier & Installation – RAB INDIA",
     metaDescription:
-      "CCTV solutions in Chandigarh for offices, campuses, and industrial units—role-based viewing, structured cabling, and NVR sizing. Mohali and Panchkula supported.",
-    h1: "CCTV solutions in Chandigarh for enterprises, campuses, and industrial sites",
+      "Looking for a CCTV dealer in Chandigarh? RAB INDIA supplies CCTV cameras and supports selection, installation, structured cabling, and NVR sizing for offices, campuses, and industrial sites across the Tricity.",
+    h1: "CCTV dealer in Chandigarh for enterprises, campuses, and industrial sites",
     heroLead:
-      "Chandigarh projects often mix corporate standards with practical guard-desk workflows. RAB INDIA delivers industrial CCTV and commercial security systems with labelled homeruns, predictable storage growth, and remote access that respects your IT policy—not a rushed camera count.",
+      "RAB INDIA is a CCTV dealer and supplier serving Chandigarh businesses, institutions, and industrial sites. We help shortlist suitable CCTV cameras, recorders, and related components, then support structured installation, storage planning, and handover that fits your site's security and IT requirements.",
     eyebrow: "Chandigarh Tricity · CCTV",
     breadcrumbLabel: "CCTV in Chandigarh",
     whyTitle: "Why Chandigarh teams choose RAB INDIA",
@@ -92,7 +92,8 @@ export const CCTV_LOCAL_LANDINGS = [
     industriesIntro:
       "Each sector stresses different sightlines—lobbies, docks, or perimeter—but the delivery method stays structured: survey, design, install, train.",
     faqs: [
-      { q: "Do you install CCTV in Chandigarh only, or nearby cities too?", a: "We routinely support Mohali, Panchkula, New Chandigarh, and Dera Bassi from the same practice, with logistics agreed up front." },
+      { q: "Are you a CCTV dealer in Chandigarh?", a: "RAB INDIA supplies CCTV cameras and related recording equipment for commercial, institutional, and industrial requirements. Product selection is based on the site, coverage, and recording needs." },
+      { q: "Do you provide CCTV installation in Chandigarh and nearby cities?", a: "Yes. We support Chandigarh, Mohali, Panchkula, New Chandigarh, and Dera Bassi, with survey and installation logistics agreed up front." },
       { q: "Are you a CCTV company in Chandigarh for industrial sites?", a: "Yes. We specify industrial cameras and recorders for plants and logistics gates, not only office corridors." },
       { q: "What should I expect from a Chandigarh CCTV survey?", a: "A walkthrough of sightlines, cable routes, retention needs, and IT constraints—then a written scope you can circulate internally." },
       { q: "Can factory surveillance systems share our office network?", a: "Often on a segregated VLAN or dedicated recorder network. We align with your IT team before installation starts." },
@@ -107,19 +108,19 @@ export const CCTV_LOCAL_LANDINGS = [
       { label: "CCTV in Baddi", to: "/cctv-installation-baddi" },
       { label: "Panchkula CCTV", to: "/cctv-installation-panchkula" }
     ],
-    ctaTitle: "Request a Chandigarh CCTV survey",
+    ctaTitle: "Enquire with a CCTV dealer in Chandigarh",
     ctaBody: "Tell us your building or campus, approximate camera count, and retention goals. We reply with a clear next step—not a generic brochure.",
-    imageAlt: "CCTV solutions for a Chandigarh enterprise or campus"
+    imageAlt: "CCTV cameras and security equipment supplied for a Chandigarh enterprise or campus"
   }),
   city({
     route: "cctv-installation-mohali",
     locationSlug: "mohali",
-    metaTitle: "CCTV Installation in Mohali | RAB INDIA",
+    metaTitle: "CCTV Dealer in Mohali | Camera Supplier & Installation – RAB INDIA",
     metaDescription:
-      "CCTV installation in Mohali for IT parks and plants—industrial cameras, structured cabling, and NVR sizing. RAB INDIA supports Mohali, Chandigarh, and Panchkula.",
-    h1: "CCTV installation in Mohali for IT parks, plants, and commercial sites",
+      "Looking for a CCTV dealer in Mohali? RAB INDIA supplies CCTV cameras and supports product selection, installation, structured cabling, and NVR sizing for IT parks, plants, and commercial sites across the Tricity.",
+    h1: "CCTV dealer in Mohali for IT parks, plants, and commercial sites",
     heroLead:
-      "Mohali mixes high-throughput IT parks with light industrial units that need practical factory surveillance—not showroom demos. RAB INDIA installs industrial CCTV with retention you can defend, clean cabling, and handover your facilities team can support.",
+      "RAB INDIA supplies CCTV cameras and recording equipment for Mohali IT parks, industrial units, and commercial properties. We help match camera types and recording capacity to the site's coverage needs, with structured cabling, installation, and a practical handover for your facilities team.",
     eyebrow: "Mohali · CCTV",
     breadcrumbLabel: "CCTV in Mohali",
     whyTitle: "Why Mohali sites choose RAB INDIA",
@@ -144,7 +145,8 @@ export const CCTV_LOCAL_LANDINGS = [
     industriesIntro:
       "Mohali deployments often blend lobby visibility with yard and dock evidence—scopes stay separate so procurement stays clear.",
     faqs: [
-      { q: "Do you provide CCTV installation in Mohali?", a: "Yes. We survey Mohali IT parks and industrial units, then deliver structured installation with commissioning checklists." },
+      { q: "Are you a CCTV dealer in Mohali?", a: "Yes. RAB INDIA supplies CCTV cameras and related recording equipment for IT parks, industrial units, and commercial properties. We help identify suitable equipment based on site requirements." },
+      { q: "Do you provide CCTV installation in Mohali?", a: "Yes. We survey Mohali sites and provide structured installation with commissioning checks and handover." },
       { q: "Can you install industrial CCTV solutions with our existing network team?", a: "We work alongside your IT contact on VLANs, uplinks, and remote access policy before ceilings close." },
       { q: "Do you cover factory surveillance for Mohali plants?", a: "Yes. Perimeter, production, and dock lines are planned for lighting and retention targets from a walkthrough." },
       { q: "Is Chandigarh Tricity covered from the same team?", a: "Chandigarh and Panchkula are routine extensions with timelines agreed in the project plan." },
@@ -159,19 +161,19 @@ export const CCTV_LOCAL_LANDINGS = [
       { label: "Panchkula", to: "/cctv-installation-panchkula" },
       { label: "All service areas", to: "/locations" }
     ],
-    ctaTitle: "Book a Mohali CCTV survey",
+    ctaTitle: "Enquire with a CCTV dealer in Mohali",
     ctaBody: "Share your park or plant address, gate count, and how long you need recordings kept. We respond with survey timing and scope clarity.",
-    imageAlt: "CCTV installation at a Mohali IT park or industrial site"
+    imageAlt: "CCTV cameras supplied for a Mohali IT park or industrial site"
   }),
   city({
     route: "cctv-installation-panchkula",
     locationSlug: "panchkula",
-    metaTitle: "CCTV Installation in Panchkula | RAB INDIA",
+    metaTitle: "CCTV Dealer in Panchkula | Camera Supplier & Installation – RAB INDIA",
     metaDescription:
-      "CCTV installation in Panchkula for campuses and logistics gates—industrial cameras, NVR sizing, and clean handover. Chandigarh Tricity coverage from RAB INDIA.",
-    h1: "CCTV installation in Panchkula for campuses, industries, and logistics gates",
+      "Looking for a CCTV dealer in Panchkula? RAB INDIA supplies CCTV cameras and supports equipment selection, installation, NVR sizing, and commissioning for campuses, industries, and logistics sites across Chandigarh Tricity.",
+    h1: "CCTV dealer in Panchkula for campuses, industries, and logistics gates",
     heroLead:
-      "Panchkula sites often coordinate with the same fleets and security policies as Chandigarh and Mohali. RAB INDIA installs industrial CCTV and commercial security systems with consistent naming, retention targets, and documentation your multi-site team can reuse.",
+      "RAB INDIA supplies CCTV cameras and recording equipment for Panchkula campuses, industrial units, and commercial properties. We help select equipment for gates, yards, and buildings, and can support installation, recording retention planning, and documented commissioning.",
     eyebrow: "Panchkula · CCTV",
     breadcrumbLabel: "CCTV in Panchkula",
     whyTitle: "Why Panchkula clients choose RAB INDIA",
@@ -196,7 +198,8 @@ export const CCTV_LOCAL_LANDINGS = [
     industriesIntro:
       "Panchkula mixes institutional calm with active gates—design balances privacy expectations with operational evidence needs.",
     faqs: [
-      { q: "Do you install CCTV in Panchkula?", a: "Yes. We survey Panchkula campuses and industrial gates, then install and commission with documented training." },
+      { q: "Are you a CCTV dealer in Panchkula?", a: "RAB INDIA supplies CCTV cameras and related recording equipment for institutional, commercial, and industrial sites in Panchkula." },
+      { q: "Do you provide CCTV installation in Panchkula?", a: "Yes. We survey campuses and industrial gates, then support installation and commissioning with documented handover." },
       { q: "Do you work across Chandigarh Tricity?", a: "Chandigarh and Mohali are supported from the same delivery practice with agreed logistics." },
       { q: "What factory surveillance systems suit Panchkula plants?", a: "Design depends on lighting, mounting height, and retention. We shortlist after a site walk, not from a catalogue guess." },
       { q: "Can you match CCTV policy with our Chandigarh site?", a: "Yes. Naming, time sync, and role templates can be aligned for multi-location review." },
@@ -211,19 +214,19 @@ export const CCTV_LOCAL_LANDINGS = [
       { label: "Mohali CCTV", to: "/cctv-installation-mohali" },
       { label: "Blog", to: "/blog" }
     ],
-    ctaTitle: "Schedule a Panchkula CCTV survey",
+    ctaTitle: "Enquire with a CCTV dealer in Panchkula",
     ctaBody: "Describe your campus or gate layout, retention needs, and any sister sites in Tricity. We reply with a practical survey plan.",
-    imageAlt: "CCTV installation at a Panchkula campus or logistics gate"
+    imageAlt: "CCTV cameras supplied for a Panchkula campus or logistics gate"
   }),
   city({
     route: "cctv-installation-nalagarh",
     locationSlug: "nalagarh",
-    metaTitle: "CCTV Installation in Nalagarh | RAB INDIA",
+    metaTitle: "CCTV Dealer in Nalagarh | Camera Supplier & Installation – RAB INDIA",
     metaDescription:
-      "CCTV installation in Nalagarh for industrial units—factory surveillance, NVR sizing, and phased rollout. RAB INDIA serves Nalagarh, Baddi, and Barotiwala.",
-    h1: "CCTV installation in Nalagarh for factories and industrial estates",
+      "Looking for a CCTV dealer in Nalagarh? RAB INDIA supplies CCTV cameras and supports selection, installation, NVR sizing, and phased CCTV deployments for factories and industrial units across Nalagarh, Baddi, and Barotiwala.",
+    h1: "CCTV dealer in Nalagarh for factories and industrial estates",
     heroLead:
-      "Nalagarh plants share the same belt realities as Baddi—dust, shift traffic, and tight maintenance windows. RAB INDIA delivers industrial CCTV with dock and perimeter clarity, storage sized for real retention, and commissioning evidence your safety and IT teams can audit.",
+      "RAB INDIA supplies CCTV cameras and recording equipment for factories and industrial estates in Nalagarh. We help choose suitable cameras for production areas, gates, and dispatch bays, with NVR sizing, installation support, and commissioning planned around site operations.",
     eyebrow: "Nalagarh industrial belt · CCTV",
     breadcrumbLabel: "CCTV in Nalagarh",
     whyTitle: "Why Nalagarh plants choose RAB INDIA",
@@ -248,7 +251,8 @@ export const CCTV_LOCAL_LANDINGS = [
     industriesIntro:
       "Regulated and logistics-heavy sites dominate—retention and access control to footage are scoped for audit questions.",
     faqs: [
-      { q: "Do you provide CCTV installation in Nalagarh?", a: "Yes. We survey Nalagarh industrial units and deliver structured installation with commissioning checklists." },
+      { q: "Are you a CCTV dealer in Nalagarh?", a: "Yes. RAB INDIA supplies CCTV cameras and related recording equipment for factories, warehouses, and industrial units in the Nalagarh belt." },
+      { q: "Do you provide CCTV installation in Nalagarh?", a: "Yes. We survey industrial units and support structured installation with commissioning checks and handover." },
       { q: "Can we start with a small CCTV pilot in Nalagarh?", a: "Often yes. Phase-one gates and critical bays are common; expansion keeps the same naming and storage logic." },
       { q: "What industrial CCTV solutions work on Nalagarh plants?", a: "We match cameras and NVR resources to lighting, distance, and retention after a walkthrough—not a one-size SKU list." },
       { q: "Do you also work in Baddi and Barotiwala?", a: "Yes. The belt is our highest-density region; timelines are agreed realistically for each site." },
@@ -263,9 +267,9 @@ export const CCTV_LOCAL_LANDINGS = [
       { label: "Intercom in Nalagarh", to: "/intercom-system-nalagarh" },
       { label: "Product details", to: "/product/cctv" }
     ],
-    ctaTitle: "Book a Nalagarh CCTV survey",
+    ctaTitle: "Enquire with a CCTV dealer in Nalagarh",
     ctaBody: "Share your unit location, critical zones, and retention targets. We respond with survey timing and a clear scope path.",
-    imageAlt: "CCTV installation at a Nalagarh industrial unit"
+    imageAlt: "CCTV cameras supplied for a Nalagarh industrial unit"
   }),
   city({
     route: "cctv-installation-haridwar",
@@ -322,12 +326,12 @@ export const CCTV_LOCAL_LANDINGS = [
   city({
     route: "cctv-installation-shimla",
     locationSlug: "shimla",
-    metaTitle: "CCTV Installation in Shimla | RAB INDIA",
+    metaTitle: "CCTV Dealer in Shimla | Camera Supplier & Installation – RAB INDIA",
     metaDescription:
-      "CCTV installation in Shimla for hospitality, institutions, and campuses—weather-aware design, clean cabling, and role-based viewing. RAB INDIA.",
-    h1: "CCTV installation in Shimla for hospitality, institutions, and hillside campuses",
+      "Looking for a CCTV dealer in Shimla? RAB INDIA supplies CCTV cameras and supports equipment selection, weather-aware installation, clean cabling, and role-based viewing for hotels, institutions, and campuses.",
+    h1: "CCTV dealer in Shimla for hospitality, institutions, and hillside campuses",
     heroLead:
-      "Shimla properties face weather, access, and privacy constraints that flat-city templates ignore. RAB INDIA installs commercial security and CCTV systems with weather-aware mounting, practical retention, and policies your front desk and facilities team can run day to day.",
+      "RAB INDIA supplies CCTV cameras and recording equipment for hotels, institutions, and hillside properties in Shimla. We help select equipment suited to weather exposure, viewing requirements, and recording needs, and support installation with discreet cabling and practical handover.",
     eyebrow: "Shimla · CCTV",
     breadcrumbLabel: "CCTV in Shimla",
     whyTitle: "Why Shimla properties choose RAB INDIA",
@@ -352,7 +356,8 @@ export const CCTV_LOCAL_LANDINGS = [
     industriesIntro:
       "Public-area coverage follows practical privacy guidance—operational policies are part of design, not an afterthought.",
     faqs: [
-      { q: "Do you install CCTV in Shimla year-round?", a: "Yes, with weather-aware scheduling for exposed mounts. We confirm access and safety windows before survey dates." },
+      { q: "Are you a CCTV dealer in Shimla?", a: "RAB INDIA supplies CCTV cameras and related recording equipment for hospitality, institutional, and commercial properties in Shimla." },
+      { q: "Do you provide CCTV installation in Shimla?", a: "Yes. Installation planning considers exposed locations, weather conditions, access, and the property's coverage requirements." },
       { q: "What commercial security solutions suit Shimla hotels?", a: "Lobby, parking, and service corridors are scoped with guest privacy and night staffing in mind." },
       { q: "Can you provide industrial CCTV for campus utility areas?", a: "Yes. Yards and plant rooms use industrial classes when distance and lighting require it." },
       { q: "Do you work elsewhere in Himachal?", a: "Baddi–Nalagarh is our densest belt; Shimla, Kasauli, and Kala Amb are supported when timelines align." },
@@ -367,9 +372,9 @@ export const CCTV_LOCAL_LANDINGS = [
       { label: "Himachal overview", to: "/industrial-security-himachal-pradesh" },
       { label: "Contact", to: "/#contact" }
     ],
-    ctaTitle: "Book a Shimla CCTV survey",
+    ctaTitle: "Enquire with a CCTV dealer in Shimla",
     ctaBody: "Share your property type, priority areas, and retention needs. We respond with weather-aware survey timing and scope notes.",
-    imageAlt: "CCTV installation at a Shimla hospitality or campus property"
+    imageAlt: "CCTV cameras supplied for a Shimla hospitality or campus property"
   })
 ];
 
