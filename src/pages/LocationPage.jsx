@@ -7,6 +7,7 @@ import Breadcrumbs from "../components/Breadcrumbs";
 import { SITE_ORIGIN } from "../seo/site";
 import { breadcrumbListNode, webPageNode, faqPageNode, coreEntityGraph, locationDeploymentServiceNode } from "../seo/schemaBuilders";
 import { getLocation } from "../data/localPages";
+import { CCTV_LOCAL_LANDINGS } from "../data/cctvLocalLandings";
 
 export default function LocationPage() {
   const { slug } = useParams();
@@ -105,6 +106,11 @@ export default function LocationPage() {
           </section>
           <nav className="seo-inline-nav" aria-label="Related services">
             <span className="seo-inline-label">Popular next steps:</span>
+            {CCTV_LOCAL_LANDINGS.filter((landing) => landing.locationSlug === page.slug).map((landing) => (
+              <Link key={landing.route} to={`/${landing.route}`}>
+                CCTV in {page.cityLabel}
+              </Link>
+            ))}
             <Link to="/services/cctv-solutions">CCTV solutions</Link>
             <Link to="/services/biometric-attendance-machine">Biometric attendance</Link>
             <Link to="/services/boom-barrier">Boom barriers</Link>
