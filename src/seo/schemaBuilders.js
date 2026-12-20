@@ -13,7 +13,19 @@ const LOCAL_ID = `${SITE_ORIGIN}/#localbusiness`;
 const WEBSITE_ID = `${SITE_ORIGIN}/#website`;
 
 /** Primary service areas for LocalBusiness + Service JSON-LD (target markets). */
-export const AREA_SERVED_NAMES = ["Baddi", "Chandigarh", "Mohali", "Panchkula", "Nalagarh"];
+export const AREA_SERVED_NAMES = [
+  "Chandigarh",
+  "Mohali",
+  "Zirakpur",
+  "Dera Bassi",
+  "Ludhiana",
+  "Jalandhar",
+  "Patiala",
+  "Amritsar",
+  "Bathinda",
+  "Hoshiarpur",
+  "Mandi Gobindgarh"
+];
 
 export function organizationNode() {
   return {
