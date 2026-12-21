@@ -1763,3 +1763,122 @@ a.seo-card:hover {
   .locations-city-grid { grid-template-columns: 1fr; }
   .locations-hub-contact-actions { width: 100%; }
 }
+
+
+/* State-wise service locations directory */
+.locations-hub-highlights a {
+  padding: 0.45rem 0.8rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: #fff;
+  color: #334155;
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+.locations-hub-highlights a:hover {
+  border-color: var(--accent);
+  color: var(--primary-strong);
+}
+.locations-primary-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.85rem;
+  margin: -1rem 0 3rem;
+}
+.locations-primary-card {
+  min-width: 0;
+  padding: 1rem;
+  border: 1px solid #d9c89f;
+  border-radius: 14px;
+  background: #fffdf7;
+}
+.locations-primary-tag {
+  display: inline-block;
+  margin-bottom: 0.55rem;
+  color: #86621e;
+  font-size: 0.65rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+}
+.locations-primary-card h3 {
+  margin: 0 0 0.65rem;
+  color: var(--text);
+  font-size: 1.05rem;
+}
+.locations-primary-card a,
+.locations-directory-link {
+  color: #1d4ed8;
+  font-size: 0.86rem;
+  font-weight: 700;
+}
+.locations-no-page {
+  color: var(--muted);
+  font-size: 0.82rem;
+}
+.locations-state-section {
+  scroll-margin-top: 110px;
+}
+.locations-directory-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.8rem;
+}
+.locations-directory-card {
+  min-width: 0;
+  padding: 1rem;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: #fff;
+}
+.locations-directory-card.is-primary {
+  border-color: #d9c89f;
+  background: #fffdf7;
+}
+.locations-directory-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+.locations-directory-title h3 {
+  margin: 0;
+  color: var(--text);
+  font-size: 1rem;
+}
+.locations-directory-title > span {
+  flex: 0 0 auto;
+  color: #86621e;
+  font-size: 0.68rem;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+.locations-industrial-areas {
+  margin-top: 0.7rem;
+  padding-top: 0.65rem;
+  border-top: 1px solid var(--line);
+}
+.locations-industrial-areas > span {
+  color: #64748b;
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.locations-industrial-areas p {
+  margin: 0.3rem 0 0;
+  color: var(--muted);
+  font-size: 0.83rem;
+  line-height: 1.5;
+}
+.locations-directory-link {
+  display: inline-block;
+  margin-top: 0.7rem;
+}
+@media (max-width: 900px) {
+  .locations-primary-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .locations-directory-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 640px) {
+  .locations-primary-grid,
+  .locations-directory-grid { grid-template-columns: 1fr; }
+}
