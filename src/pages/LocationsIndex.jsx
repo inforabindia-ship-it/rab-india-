@@ -11,11 +11,6 @@ const title = "RAB INDIA Service Locations Across North India";
 const description =
   "Explore RAB INDIA's listed service locations across Chandigarh, Punjab, Haryana, Himachal Pradesh, Jammu & Kashmir, and Uttarakhand. Contact us to confirm project requirements and site support.";
 
-const PRIMARY = new Set([
-  "Chandigarh", "Mohali", "Zirakpur", "Dera Bassi", "Ludhiana", "Jalandhar",
-  "Patiala", "Amritsar", "Bathinda", "Hoshiarpur", "Mandi Gobindgarh"
-]);
-
 const REGIONS = [
   {
     id: "chandigarh",
@@ -184,27 +179,6 @@ export default function LocationsIndex() {
             </div>
           </header>
 
-          <section className="locations-hub-intro" aria-label="Primary service locations">
-            <div>
-              <h2>Primary service locations</h2>
-              <p>These are the primary cities confirmed for RAB INDIA's service coverage.</p>
-            </div>
-            <a className="button button-primary" href="tel:+917814421210">Discuss your project</a>
-          </section>
-
-          <section className="locations-primary-grid" aria-label="Primary locations">
-            {Array.from(PRIMARY).map((name) => {
-              const loc = locationByName.get(name.toLowerCase());
-              return (
-                <article className="locations-primary-card" key={name}>
-                  <span className="locations-primary-tag">PRIMARY LOCATION</span>
-                  <h3>{name}</h3>
-                  {loc ? <Link to={`/locations/${loc.slug}`}>View location details <span aria-hidden="true">→</span></Link> : <span className="locations-no-page">Contact us for project details</span>}
-                </article>
-              );
-            })}
-          </section>
-
           <div className="locations-hub-regions">
             {REGIONS.map((region) => (
               <section className="locations-region locations-state-section" id={region.id} key={region.id}>
@@ -219,12 +193,10 @@ export default function LocationsIndex() {
                 <div className="locations-directory-grid">
                   {region.places.map((place) => {
                     const loc = locationByName.get(place.name.toLowerCase());
-                    const isPrimary = PRIMARY.has(place.name);
                     return (
-                      <article className={`locations-directory-card${isPrimary ? " is-primary" : ""}`} key={place.name}>
+                      <article className="locations-directory-card" key={place.name}>
                         <div className="locations-directory-title">
                           <h3>{place.name}</h3>
-                          {isPrimary && <span>Primary</span>}
                         </div>
                         {place.areas?.length > 0 && (
                           <div className="locations-industrial-areas">
