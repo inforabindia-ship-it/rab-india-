@@ -613,6 +613,130 @@ export default function ProductDetail() {
             </>
           ) : null}
 
+          {productId === "telecom" ? (
+            <>
+              <section className="product-page-block">
+                <h2 className="product-page-h2">Business telephone and communication systems</h2>
+                <p>
+                  Business communication systems help teams manage incoming and outgoing calls,
+                  connect departments through extensions and direct callers to the right person.
+                  RAB INDIA supplies telecom and intercom equipment for offices, factories,
+                  institutions, hotels and multi-site organisations. The appropriate system
+                  depends on the number of users, call traffic, locations, existing telephone
+                  lines, network readiness and the features required by the organisation.
+                </p>
+                <p>
+                  A well-planned telephone system should account for current extension needs as
+                  well as future additions. Reception and operator requirements, department
+                  calling, external line capacity, remote users and integration with existing
+                  infrastructure should be considered before selecting a PBX platform.
+                </p>
+              </section>
+
+              <section className="product-page-block">
+                <h2 className="product-page-h2">Types of PBX and office communication systems</h2>
+                <h3 className="product-feature-title">EPABX and digital PBX</h3>
+                <p>
+                  EPABX and digital PBX systems manage internal extensions and shared external
+                  telephone lines. They can suit offices and facilities that need desk-phone
+                  communication, call transfers and centralised call handling. Capacity,
+                  extension types, line interfaces and required features should be checked
+                  against the existing telecom setup.
+                </p>
+                <h3 className="product-feature-title">IP-PBX systems</h3>
+                <p>
+                  An IP-PBX uses an IP network to manage telephone extensions and calls. Depending
+                  on the platform, it can support IP phones, softphones, remote extensions and
+                  links between locations. Network quality, power backup, bandwidth, security
+                  and compatibility with service-provider connections should be reviewed during
+                  planning.
+                </p>
+                <h3 className="product-feature-title">IP phones and digital telephones</h3>
+                <p>
+                  Desk phones provide users with access to the features supported by the selected
+                  PBX. IP phones connect over a data network, while digital phones are designed
+                  for compatible digital PBX extensions. Phone selection should consider user
+                  roles, display and key requirements, headset support, PoE or power needs and
+                  platform compatibility.
+                </p>
+                <h3 className="product-feature-title">Intercom and internal communication</h3>
+                <p>
+                  Intercom systems support communication between reception, security desks,
+                  departments and operational areas. The solution may use compatible telephone
+                  extensions or dedicated intercom equipment depending on the site layout,
+                  call points and communication workflow.
+                </p>
+              </section>
+
+              <section className="product-page-block">
+                <h2 className="product-page-h2">Telecom brands and platform selection</h2>
+                <p>
+                  RAB INDIA works with telecom brands including Matrix, Telesoft and Grandstream.
+                  The suitable platform and device range depend on extension capacity, call
+                  requirements, available interfaces, network infrastructure and compatibility
+                  with the customer's existing equipment. Specific features and capacities should
+                  be confirmed against the selected model and manufacturer documentation.
+                </p>
+              </section>
+
+              <section className="product-page-block">
+                <h2 className="product-page-h2">Planning, installation and support</h2>
+                <p>
+                  A telecom project may include reviewing user and extension requirements,
+                  selecting the PBX and phones, checking telephone lines and network readiness,
+                  planning cabling, installation, configuration, call testing, user orientation
+                  and handover. Expansion or replacement projects can also begin with an
+                  assessment of existing equipment and wiring.
+                </p>
+                <p>
+                  To help scope your requirement, share the number of users and extensions,
+                  number of offices or locations, expected external call traffic, existing
+                  telephone lines, preferred phone types, network availability and any
+                  requirements for reception, call routing or remote extensions. This helps
+                  establish a suitable system configuration and quotation.
+                </p>
+              </section>
+
+              <section className="product-page-block">
+                <h2 className="product-page-h2">Frequently asked questions about PBX systems</h2>
+                <h3 className="product-feature-title">What is the difference between EPABX and IP-PBX?</h3>
+                <p>
+                  Traditional EPABX and digital PBX platforms manage extensions using their
+                  supported telephone interfaces. An IP-PBX uses IP networking for compatible
+                  extensions and call handling. The right choice depends on the site's
+                  infrastructure, capacity and communication requirements.
+                </p>
+                <h3 className="product-feature-title">Can an IP-PBX connect multiple offices?</h3>
+                <p>
+                  Some IP-PBX platforms can connect extensions across locations using suitable
+                  network links or supported service configurations. Network security, call
+                  quality and compatibility need to be assessed for each deployment.
+                </p>
+                <h3 className="product-feature-title">Can existing analogue phones or lines be retained?</h3>
+                <p>
+                  This depends on the selected PBX and the interfaces it supports. Existing
+                  lines and phones should be checked for compatibility before planning a
+                  migration or expansion.
+                </p>
+                <h3 className="product-feature-title">How many extensions do we need?</h3>
+                <p>
+                  Extension capacity should cover current users and foreseeable growth, along
+                  with reception, shared phones and operational areas. External call capacity
+                  is a separate requirement and should be planned from expected call traffic.
+                </p>
+              </section>
+
+              <section className="product-page-block">
+                <h2 className="product-page-h2">Discuss your telecom requirement</h2>
+                <p>
+                  Contact RAB INDIA to discuss EPABX, digital PBX, IP-PBX, IP phones or intercom
+                  requirements. Share your user count and existing setup so that the system can
+                  be assessed against your communication needs.
+                </p>
+              </section>
+            </>
+          ) : null}
+
           <div className="product-page-actions">
             <Link to={{ pathname: "/", hash: "contact" }} className="button button-primary">
               Request a quote
