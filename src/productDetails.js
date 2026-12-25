@@ -465,6 +465,39 @@ export const productDetails = {
           "Hooters and sounders provide loud, clear audible warning across the building so people can evacuate in time. Levels and placement follow your floor plan, ambient noise, and statutory expectations for the facility type."
       }
     ],
-    sections: []
+    sections: [
+      {
+        heading: "Fire alarm system design and planning",
+        items: [
+          "Conventional panels are commonly considered for smaller sites with clearly defined zones; addressable panels can identify individual devices and support more detailed event information on larger or more complex premises.",
+          "Detector selection and placement should account for the room use, ceiling height, airflow, environmental conditions and potential sources of unwanted alarms.",
+          "Manual call points, sounders and visual indicators should be coordinated with escape routes, occupancy, ambient noise and the site's evacuation plan.",
+          "System zoning, cable routes, standby power, interfaces and cause-and-effect requirements should be reviewed against the building layout and applicable fire-safety requirements."
+        ]
+      },
+      {
+        heading: "Fire alarm brands",
+        items: [
+          "RAB INDIA works with fire alarm brands including Honeywell, Notifier, Siemens, Bosch and Agni. The suitable make and model depend on the project specification, system architecture, compatibility, applicable approvals and product availability."
+        ]
+      },
+      {
+        heading: "Installation, testing and support",
+        items: [
+          "Project scope can include requirement review, device and panel selection, coordinated installation, configuration, testing, commissioning, documentation and user orientation.",
+          "Device quantities and locations, panel capacity, cable type, backup arrangements and integration with other building systems should be confirmed through the project design and relevant site requirements.",
+          "Testing, maintenance and periodic inspection should follow the manufacturer's instructions and applicable local fire and life-safety requirements."
+        ]
+      },
+      {
+        heading: "Frequently asked questions about fire alarm systems",
+        items: [
+          "What is the difference between conventional and addressable fire alarm systems? Conventional systems generally identify an alarm by zone, while addressable systems can identify the individual device reporting the event, subject to the panel and system design.",
+          "Where should smoke and heat detectors be installed? Detector type and location depend on the room's use, ceiling height, airflow and environmental conditions; placement should be established by a competent design against applicable requirements.",
+          "What is a manual call point? It is a manually operated device that allows a person to activate the fire alarm when a fire or immediate risk is observed.",
+          "Does RAB INDIA supply and install fire alarm systems? RAB INDIA can support fire alarm equipment supply, installation and project coordination, with the exact scope confirmed against the site and project requirements."
+        ]
+      }
+    ]
   }
 };
