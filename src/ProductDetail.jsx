@@ -485,6 +485,134 @@ export default function ProductDetail() {
             </>
           ) : null}
 
+          {productId === "weighing" ? (
+            <>
+              <section className="product-page-block">
+                <h2 className="product-page-h2">Industrial weighing systems for production and dispatch</h2>
+                <p>
+                  Accurate weighing supports material receipt, production, packing, quality
+                  checks, inventory and dispatch. RAB INDIA supplies industrial and commercial
+                  weighing equipment for factories, warehouses, laboratories and other business
+                  operations. The suitable scale depends on the material being weighed, load range,
+                  required readability, operating environment and how the weight data will be used.
+                </p>
+                <p>
+                  Before selecting a scale, it is important to understand the minimum and maximum
+                  loads, weighing frequency, platform or pan size, accuracy requirements, available
+                  space and whether the equipment needs to connect with a printer, computer or
+                  production system. Matching the equipment to the task helps make weighing
+                  practical and repeatable.
+                </p>
+              </section>
+
+              <section className="product-page-block">
+                <h2 className="product-page-h2">Types of weighing scales</h2>
+                <h3 className="product-feature-title">Industrial platform and tabletop scales</h3>
+                <p>
+                  Platform scales are used for cartons, raw materials, components and other
+                  heavier loads, while tabletop scales suit smaller items and workbench
+                  applications. Capacity, platform dimensions, construction and readability
+                  should be selected for the actual load and working conditions.
+                </p>
+                <h3 className="product-feature-title">Analytical weighing balances</h3>
+                <p>
+                  Analytical balances are intended for applications that require fine readability
+                  and controlled weighing practices, such as laboratory and quality-control work.
+                  The installation surface, environment, calibration requirements and operating
+                  procedure all influence weighing performance.
+                </p>
+                <h3 className="product-feature-title">Scales with printer and label output</h3>
+                <p>
+                  Printer-enabled weighing systems can produce weight slips or labels for
+                  identification, packing and record keeping. Printer type, label format,
+                  connectivity and software compatibility should be confirmed against the
+                  customer's workflow.
+                </p>
+                <h3 className="product-feature-title">Batch and piece-counting scales</h3>
+                <p>
+                  Batch weighing can support controlled quantity or weight-based processes where
+                  the selected model provides the required functions. Piece-counting scales use
+                  a known sample weight to estimate the quantity of similar parts; accurate
+                  results depend on consistent sample selection and the scale's specified
+                  counting resolution.
+                </p>
+                <h3 className="product-feature-title">Micro and precision weighing scales</h3>
+                <p>
+                  Higher-resolution weighing equipment is used where small mass differences matter.
+                  These instruments need suitable environmental conditions, careful handling and
+                  appropriate calibration and verification practices.
+                </p>
+              </section>
+
+              <section className="product-page-block">
+                <h2 className="product-page-h2">Weighing scale brands</h2>
+                <p>
+                  RAB INDIA works with weighing equipment brands including Eagle, Essae, Leo, CAS
+                  and Phoenix. Product availability and suitable models vary by category and
+                  specification. Capacity, readability, platform size, display, power arrangement,
+                  connectivity and service requirements should be reviewed before finalising a
+                  model.
+                </p>
+              </section>
+
+              <section className="product-page-block">
+                <h2 className="product-page-h2">Selection, installation and service support</h2>
+                <p>
+                  The project scope may include understanding the weighing application, selecting
+                  a suitable model, installation or commissioning, user guidance and service
+                  support. Where required, printer or data connectivity can be reviewed as part
+                  of the system specification. Calibration and verification arrangements should
+                  be agreed according to the instrument, application and applicable requirements.
+                </p>
+                <p>
+                  To help identify suitable equipment, share the material being weighed, minimum
+                  and maximum load, required readability, platform or pan dimensions, daily usage,
+                  operating environment and any printer, batch, counting or software interface
+                  requirement. This information helps narrow the options and prepare an
+                  appropriate quotation.
+                </p>
+              </section>
+
+              <section className="product-page-block">
+                <h2 className="product-page-h2">Frequently asked questions about weighing scales</h2>
+                <h3 className="product-feature-title">How do I choose the capacity of an industrial weighing scale?</h3>
+                <p>
+                  Choose a capacity that safely covers the heaviest expected load while retaining
+                  the readability needed for the task. Platform size, load distribution and the
+                  operating environment should also be considered.
+                </p>
+                <h3 className="product-feature-title">What is the difference between capacity and readability?</h3>
+                <p>
+                  Capacity is the maximum load the instrument is designed to weigh. Readability
+                  is the smallest displayed increment. The required values depend on the
+                  application and should be checked in the manufacturer's specifications.
+                </p>
+                <h3 className="product-feature-title">Can a weighing scale print weight slips or labels?</h3>
+                <p>
+                  Some models support compatible printers or integrated printing. Confirm the
+                  required slip or label format, interface and software compatibility when
+                  selecting the equipment.
+                </p>
+                <h3 className="product-feature-title">Do weighing scales require calibration?</h3>
+                <p>
+                  Weighing instruments should be checked and maintained in line with the
+                  manufacturer's guidance, the application and applicable legal or quality
+                  requirements. The appropriate calibration or verification process depends
+                  on the instrument and its use.
+                </p>
+              </section>
+
+              <section className="product-page-block">
+                <h2 className="product-page-h2">Discuss your weighing requirement</h2>
+                <p>
+                  Contact RAB INDIA with your load range, application and accuracy requirements.
+                  Our team can help review suitable industrial, analytical, printing, batch and
+                  counting scale options for your operation.
+                </p>
+              </section>
+            </>
+          ) : null}
+
           <div className="product-page-actions">
             <Link to={{ pathname: "/", hash: "contact" }} className="button button-primary">
               Request a quote
