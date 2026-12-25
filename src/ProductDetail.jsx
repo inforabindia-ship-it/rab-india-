@@ -234,6 +234,130 @@ export default function ProductDetail() {
             </>
           ) : null}
 
+          {productId === "networking" ? (
+            <>
+              <section className="product-page-block">
+                <h2 className="product-page-h2">Network infrastructure for offices and industrial sites</h2>
+                <p>
+                  A dependable business network connects people, computers, servers, cameras and
+                  other devices across an office, campus or industrial facility. RAB INDIA supports
+                  network infrastructure planning for workplaces, server rooms, production areas
+                  and multi-building sites, with attention to connectivity, security, cable
+                  organisation and future expansion.
+                </p>
+                <p>
+                  The design should begin with the number and type of users and devices, the
+                  applications they rely on, site distances, available pathways and expected
+                  growth. A structured plan helps avoid congestion, unorganised cabling and
+                  difficult maintenance as the network expands.
+                </p>
+              </section>
+
+              <section className="product-page-block">
+                <h2 className="product-page-h2">Core networking products and components</h2>
+                <h3 className="product-feature-title">Structured cabling</h3>
+                <p>
+                  Structured cabling provides an organised physical foundation for data and voice
+                  connectivity. Cable routes, patch panels, outlets, racks and labelling should be
+                  planned together so that moves, additions and fault-finding are easier to manage.
+                  Product selection depends on distance, bandwidth needs and the site environment.
+                </p>
+                <h3 className="product-feature-title">Managed switches</h3>
+                <p>
+                  Managed switches connect wired devices and provide network controls such as VLAN
+                  segmentation, traffic prioritisation and monitoring, depending on the model.
+                  Port count, uplink capacity, PoE requirements and management features should be
+                  matched to the connected devices and network design.
+                </p>
+                <h3 className="product-feature-title">Firewall</h3>
+                <p>
+                  A firewall helps control traffic between networks according to configured
+                  security policies. The appropriate appliance and subscription features depend
+                  on internet bandwidth, users, applications, remote access needs and the security
+                  controls required by the organisation.
+                </p>
+                <h3 className="product-feature-title">Wireless solutions</h3>
+                <p>
+                  Business Wi-Fi planning considers coverage, user density, interference, roaming
+                  and the applications used in each area. Access point placement and capacity
+                  should be based on the building layout and expected concurrent users rather than
+                  coverage estimates alone.
+                </p>
+                <h3 className="product-feature-title">IT racks and enclosures</h3>
+                <p>
+                  Racks organise switches, patch panels, servers and related equipment. Rack
+                  selection should consider equipment depth, usable capacity, ventilation,
+                  cable entry, power distribution and access for maintenance.
+                </p>
+              </section>
+
+              <section className="product-page-block">
+                <h2 className="product-page-h2">Networking brands</h2>
+                <p>
+                  Depending on the product category and project specification, RAB INDIA works
+                  with networking brands including D-Link, Molex, CommScope, Norden, Fortinet,
+                  Cisco, Check Point, Sophos, SonicWall, HPE Aruba, Netgear, Grandstream and
+                  MikroTik. The final make and model are selected against technical requirements,
+                  compatibility and availability.
+                </p>
+              </section>
+
+              <section className="product-page-block">
+                <h2 className="product-page-h2">Networking design, supply and support</h2>
+                <p>
+                  A project may include requirement assessment, network layout and product
+                  selection, structured cabling, rack and switch installation, wireless
+                  deployment, firewall configuration, testing, documentation and handover.
+                  The exact scope is confirmed after reviewing the site and the customer's
+                  operational and security requirements.
+                </p>
+                <p>
+                  To help us understand your requirement, share the site or floor layout, number
+                  of users, approximate device count, internet bandwidth, wireless coverage
+                  areas, existing equipment and any planned expansion. This helps establish a
+                  suitable bill of quantities and implementation approach.
+                </p>
+              </section>
+
+              <section className="product-page-block">
+                <h2 className="product-page-h2">Frequently asked networking questions</h2>
+                <h3 className="product-feature-title">What is the difference between a managed and unmanaged switch?</h3>
+                <p>
+                  An unmanaged switch provides basic device connectivity with little configuration.
+                  A managed switch offers additional controls and visibility, such as VLANs,
+                  monitoring and traffic management, depending on the model.
+                </p>
+                <h3 className="product-feature-title">Do I need a firewall for my office network?</h3>
+                <p>
+                  A firewall is commonly used to control traffic between a business network and
+                  external networks. The right solution depends on the organisation's users,
+                  applications, connectivity and security policy.
+                </p>
+                <h3 className="product-feature-title">How many Wi-Fi access points does a building need?</h3>
+                <p>
+                  The number depends on floor area, walls and construction, interference, user
+                  density and the applications in use. A coverage and capacity assessment is
+                  more reliable than choosing access points from area alone.
+                </p>
+                <h3 className="product-feature-title">Can existing network infrastructure be upgraded?</h3>
+                <p>
+                  Often, existing cabling and equipment can be assessed for reuse. Compatibility,
+                  condition, available capacity and the required performance should be checked
+                  before deciding what to retain or replace.
+                </p>
+              </section>
+
+              <section className="product-page-block">
+                <h2 className="product-page-h2">Discuss your networking requirement</h2>
+                <p>
+                  Contact RAB INDIA to discuss structured cabling, managed switches, firewall,
+                  wireless networking or IT rack requirements. Our team can review the project
+                  scope and help plan an appropriate solution.
+                </p>
+              </section>
+            </>
+          ) : null}
+
           <div className="product-page-actions">
             <Link to={{ pathname: "/", hash: "contact" }} className="button button-primary">
               Request a quote
