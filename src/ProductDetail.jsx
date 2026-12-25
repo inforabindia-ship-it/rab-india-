@@ -358,6 +358,133 @@ export default function ProductDetail() {
             </>
           ) : null}
 
+          {productId === "access" ? (
+            <>
+              <section className="product-page-block">
+                <h2 className="product-page-h2">Access control and workforce management for business sites</h2>
+                <p>
+                  Access control and time-attendance systems help organisations manage entry to
+                  workplaces, record attendance and apply different permissions across departments
+                  or facilities. RAB INDIA supports requirements for offices, factories, campuses,
+                  hotels and other commercial environments, with product selection based on the
+                  site's entry points, workforce, visitor flow and operating procedures.
+                </p>
+                <p>
+                  A practical design considers who needs access, which doors or gates need control,
+                  how visitors are handled, what records administrators need and how the system
+                  should behave during power or network interruptions. The devices, software and
+                  access rules should be selected as one coordinated system.
+                </p>
+              </section>
+
+              <section className="product-page-block">
+                <h2 className="product-page-h2">Biometric attendance and access control</h2>
+                <h3 className="product-feature-title">Time and attendance machines</h3>
+                <p>
+                  Fingerprint, face-recognition and card-based terminals can record employee
+                  attendance at designated locations. Device selection should consider workforce
+                  size, shift patterns, operating conditions, connectivity and the attendance
+                  reports required by HR and administration teams.
+                </p>
+                <h3 className="product-feature-title">Door access control</h3>
+                <p>
+                  Access readers can use cards, PINs or biometric credentials to manage entry to
+                  selected rooms and restricted areas. Controllers, readers, door hardware and
+                  software are planned according to the number of doors, user groups, access
+                  schedules and required event records.
+                </p>
+                <h3 className="product-feature-title">Turnstiles and boom barriers</h3>
+                <p>
+                  Tripod turnstiles and other pedestrian gates can help regulate staff or visitor
+                  movement at controlled entrances. Boom barriers manage vehicle entry and exit
+                  at parking areas, campuses and industrial gates. They may be paired with
+                  authorised credentials or guard-operated procedures where the project requires.
+                </p>
+                <h3 className="product-feature-title">Security screening and patrol systems</h3>
+                <p>
+                  Walk-through and handheld metal detectors and baggage scanners support screening
+                  procedures at selected entrances. Guard patrol systems use checkpoints and
+                  patrol records to help supervisors review whether assigned rounds have been
+                  completed. Equipment and operating procedures should be selected for the
+                  expected visitor or staff flow.
+                </p>
+                <h3 className="product-feature-title">Hotel locks and related access products</h3>
+                <p>
+                  Electronic hotel locks can support controlled guest-room access and front-desk
+                  workflows. RFID readers and tags, safe locks and sliding gate motors address
+                  other access-related requirements and should be specified according to the
+                  intended application and compatible system components.
+                </p>
+              </section>
+
+              <section className="product-page-block">
+                <h2 className="product-page-h2">Brands and product selection</h2>
+                <p>
+                  RAB INDIA works with brands including eSSL, Realtime, Mantra, Secureye, Hikvision
+                  and ZKTeco across relevant biometric, attendance and access-control categories.
+                  The available make and model depend on the product type, project specification
+                  and current availability. Device compatibility, software requirements and
+                  integration needs should be checked before finalising the selection.
+                </p>
+              </section>
+
+              <section className="product-page-block">
+                <h2 className="product-page-h2">Planning and implementation</h2>
+                <p>
+                  A project may include a review of entry points, user and visitor categories,
+                  device selection, controller and cabling requirements, installation,
+                  configuration, testing, administrator orientation and handover. Integration
+                  with CCTV, attendance software or other systems can be considered where
+                  supported by the selected products and agreed project scope.
+                </p>
+                <p>
+                  To help scope a requirement, share the number of employees and shifts, number
+                  of doors or gates, expected visitor and vehicle movement, preferred credential
+                  type, existing devices and any reporting or integration needs. This helps
+                  establish a practical equipment list and deployment plan.
+                </p>
+              </section>
+
+              <section className="product-page-block">
+                <h2 className="product-page-h2">Frequently asked questions about access control</h2>
+                <h3 className="product-feature-title">What is the difference between attendance and access control?</h3>
+                <p>
+                  Attendance systems record employee clock-in and clock-out activity. Access
+                  control systems determine whether a person is permitted to enter a particular
+                  door or area. Some platforms support both functions, depending on the devices
+                  and software selected.
+                </p>
+                <h3 className="product-feature-title">Can biometric access control be used for multiple doors?</h3>
+                <p>
+                  Yes. Multi-door systems can be designed with suitable controllers, readers and
+                  management software. The architecture depends on door count, site layout,
+                  connectivity and the required access rules.
+                </p>
+                <h3 className="product-feature-title">Can boom barriers and turnstiles be connected to access credentials?</h3>
+                <p>
+                  They can be integrated with compatible access systems where supported by the
+                  equipment and project design. The entry workflow, safety provisions and manual
+                  override process should also be considered.
+                </p>
+                <h3 className="product-feature-title">Can an access control system work with CCTV?</h3>
+                <p>
+                  Some systems can be integrated so that access events can be associated with
+                  relevant camera views. Compatibility between the selected access platform,
+                  recorder and software should be confirmed during planning.
+                </p>
+              </section>
+
+              <section className="product-page-block">
+                <h2 className="product-page-h2">Discuss your access control requirement</h2>
+                <p>
+                  Contact RAB INDIA to discuss biometric attendance, door access, turnstiles,
+                  boom barriers, security screening or hotel locks. Our team can review your
+                  site requirements and help identify suitable products and implementation scope.
+                </p>
+              </section>
+            </>
+          ) : null}
+
           <div className="product-page-actions">
             <Link to={{ pathname: "/", hash: "contact" }} className="button button-primary">
               Request a quote
