@@ -206,6 +206,9 @@ export const productDetails = {
       "Baggage scanner",
       "Guard patrol system",
       "Hotel locks",
+      "Sliding gate motors",
+      "Safe locks",
+      "RFID readers & tags",
       "Application (for time attendance)"
     ],
     featureItems: [
@@ -273,7 +276,45 @@ export const productDetails = {
           "A central application ties devices together for shifts, leave, exports, and alerts — so administrators can manage attendance data without juggling disconnected tools."
       }
     ],
-    sections: []
+    sections: [
+      {
+        heading: "Sliding gate motors",
+        items: [
+          "Sliding gate motors automate the opening and closing of compatible sliding gates at industrial premises, warehouses, commercial properties, residential complexes and controlled vehicle entrances.",
+          "Motor selection should be based on gate weight and length, frequency of operation, gate condition, track and alignment, site exposure and the required operating speed. The gate structure and mechanical movement should be checked before selecting the motor.",
+          "A gate automation project may include the motor, control unit, remote or access-control input, safety photocells, warning indication and manual release provisions, depending on the site design and operating requirements.",
+          "RAB INDIA works with ESSL sliding gate motor solutions. Final configuration and accessories are confirmed against the gate dimensions, usage and project requirements."
+        ]
+      },
+      {
+        heading: "Electronic safe locks",
+        items: [
+          "Electronic safe locks provide controlled locking for safes and secure storage compartments in offices, hotels, commercial premises and other facilities where access to valuables or important items needs to be managed.",
+          "Depending on the selected model, access may be managed through a keypad code or other supported credential method. Features such as user codes, master access, audit functions, emergency access and override arrangements vary by product.",
+          "Before selecting a safe lock, confirm the safe type, existing lock preparation, door thickness, available power, required user permissions and the organisation's recovery procedure for lost credentials or depleted batteries.",
+          "RAB INDIA supplies ESSL safe lock solutions, with model selection subject to compatibility and product availability."
+        ]
+      },
+      {
+        heading: "RFID readers and tags",
+        items: [
+          "RFID readers and tags support identification and credential-based access at doors, gates and selected operational points. A reader detects a compatible tag or card and passes the credential information to the connected access-control system for authorisation.",
+          "The appropriate reader and tag type depend on the required read range, mounting position, operating environment, credential format, system compatibility and whether cards, key fobs or other tag formats are preferred.",
+          "For a complete access-control deployment, reader locations, controller capacity, door hardware, user enrolment, access permissions and event logging should be considered together.",
+          "RAB INDIA works with ESSL RFID reader and tag solutions. Compatibility with existing readers, cards and controllers should be confirmed before adding to or upgrading a system."
+        ]
+      },
+      {
+        heading: "Frequently asked questions about gate motors, safe locks and RFID",
+        items: [
+          "How do I select a sliding gate motor? Selection depends on the gate's weight, length, mechanical condition, daily operating cycles, site exposure and the safety accessories required for the entrance.",
+          "Can a sliding gate motor work with an access-control system? A compatible motor controller can often accept an authorised trigger from an access-control or vehicle-entry system. The interface and safety sequence should be checked for the selected models.",
+          "Can an electronic safe lock be fitted to an existing safe? It depends on the safe's construction, lock preparation, dimensions and the selected lock model. Compatibility should be checked before purchase or installation.",
+          "What is the difference between an RFID reader and an RFID tag? The reader detects and reads the credential presented by a compatible tag or card; the access-control system then checks whether that credential is authorised.",
+          "Can existing RFID cards be reused with a new reader? Reuse depends on the card technology, frequency, credential format and controller compatibility. These should be verified before replacing or expanding equipment."
+        ]
+      }
+    ]
   },
   conference: {
     title: "Conference Room Solution",
