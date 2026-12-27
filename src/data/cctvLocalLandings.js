@@ -10,12 +10,12 @@ export const CCTV_LOCAL_LANDINGS = [
   city({
     route: "cctv-installation-baddi",
     locationSlug: "baddi",
-    metaTitle: "CCTV Installation in Baddi | RAB INDIA",
+    metaTitle: "CCTV Dealer in Baddi | Camera Supplier & Installation – RAB INDIA",
     metaDescription:
-      "CCTV installation in Baddi for factories and warehouses—industrial cameras, NVR sizing, cabling, and commissioning. RAB INDIA serves Baddi, Nalagarh, and Barotiwala.",
-    h1: "CCTV installation in Baddi for factories, warehouses, and commercial sites",
+      "Looking for a CCTV dealer in Baddi? RAB INDIA supplies CCTV cameras and recording equipment for factories, warehouses, and commercial sites, with product selection, installation, and service support across Baddi, Nalagarh, and Barotiwala.",
+    h1: "CCTV dealer in Baddi for factories, warehouses, and commercial sites",
     heroLead:
-      "The Baddi industrial belt runs on tight shift cycles, truck traffic, and dust-heavy shop floors. RAB INDIA installs industrial CCTV and factory surveillance systems sized for real retention—perimeter clarity, dock visibility, and footage your security team can actually use.",
+      "RAB INDIA is a CCTV dealer and supplier serving factories, warehouses, and commercial properties in Baddi. We help select suitable CCTV cameras and recording equipment from brands including Hikvision, CP Plus, Honeywell, and Panasonic, based on site coverage, lighting, and recording needs. We also support structured installation, NVR/DVR sizing, commissioning, and service planning.";
     eyebrow: "Baddi industrial belt · CCTV",
     breadcrumbLabel: "CCTV in Baddi",
     whyTitle: "Why plants in Baddi choose RAB INDIA",
@@ -40,10 +40,12 @@ export const CCTV_LOCAL_LANDINGS = [
     industriesIntro:
       "Coverage patterns differ by sector, but the goal is evidence you can retrieve quickly when operations or compliance teams ask.",
     faqs: [
-      { q: "Do you provide CCTV installation in Baddi?", a: "Yes. We survey Baddi-area sites, propose camera and storage sizing, then install and commission with checklists and operator training." },
-      { q: "What industrial CCTV solutions suit Baddi factories best?", a: "There is no single SKU. We match cameras and NVR resources after a walkthrough of gates, bays, and critical aisles." },
-      { q: "Can you cover factory surveillance for night shifts and truck gates?", a: "Yes. Perimeter and dock lines are planned for glare and distance so night incidents remain reviewable." },
-      { q: "Do you install commercial security systems on the same estates?", a: "We support mixed estates where plant, warehouse, and admin blocks share gates with distinct scopes." },
+      { q: "Are you a CCTV dealer in Baddi?", a: "Yes. RAB INDIA supplies CCTV cameras and related recording equipment for factories, warehouses, and commercial properties. We help shortlist suitable equipment based on the site's coverage and recording requirements." },
+      { q: "Which CCTV camera brands can I enquire about in Baddi?", a: "You can enquire about CCTV products from Hikvision, CP Plus, Honeywell, and Panasonic. The suitable range depends on the site's requirements and product availability." },
+      { q: "Do you also provide CCTV installation and service in Baddi?", a: "Yes. Along with product supply, we support site assessment, installation, commissioning, and service planning for suitable CCTV systems." },
+      { q: "Which CCTV systems are suitable for Baddi factories and warehouses?", a: "Camera selection and NVR/DVR capacity depend on gate distances, lighting, critical areas, network conditions, and required recording retention. We recommend equipment after understanding the site." },
+      { q: "Can you help with CCTV recording and storage requirements?", a: "Yes. We review camera count, resolution, frame rate, recording mode, and retention targets to help size the recording system." },
+      { q: "Do you supply CCTV for commercial properties as well as industrial sites?", a: "Yes. We can review CCTV requirements for commercial buildings, offices, warehouses, and industrial facilities." },
       { q: "How far from Baddi do you routinely work?", a: "Nalagarh and Barotiwala are common extensions; Tricity projects are scheduled when your programme needs one partner." }
     ],
     contextLinks: [
@@ -55,9 +57,9 @@ export const CCTV_LOCAL_LANDINGS = [
       { label: "Chandigarh CCTV", to: "/cctv-solutions-chandigarh" },
       { label: "Storage planning guide", to: "/blog/how-to-plan-cctv-storage-for-factories" }
     ],
-    ctaTitle: "Book a Baddi-area CCTV survey",
+    ctaTitle: "Enquire with a CCTV dealer in Baddi",
     ctaBody: "Share your plant or warehouse location, gate and bay count, and retention targets. We respond with a survey date and realistic scope outline.",
-    imageAlt: "CCTV installation at an industrial site in the Baddi area"
+    imageAlt: "CCTV cameras and recording equipment for an industrial site in the Baddi area"
   }),
   city({
     route: "cctv-solutions-chandigarh",
