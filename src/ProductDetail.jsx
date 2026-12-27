@@ -737,6 +737,51 @@ export default function ProductDetail() {
             </>
           ) : null}
 
+          {productId === "conference" ? (
+            <>
+              <section className="product-page-block">
+                <h2 className="product-page-h2">Audio visual collaboration for meeting and training spaces</h2>
+                <p>Conference-room technology should make it easy for people in the room and remote participants to see, hear and contribute. RAB INDIA supports AV requirements for huddle rooms, meeting rooms, boardrooms, training rooms, lecture spaces and auditoriums. The right combination of camera, display, microphone, loudspeaker and control equipment depends on room dimensions, seating layout, lighting, acoustics and the way the space is used.</p>
+                <p>A coordinated design considers camera sightlines, display viewing distance, microphone coverage, loudspeaker placement, power, structured cabling and network readiness together. This helps avoid disconnected equipment and makes everyday meetings easier for presenters and participants.</p>
+              </section>
+              <section className="product-page-block">
+                <h2 className="product-page-h2">Conference room products and equipment</h2>
+                <h3 className="product-feature-title">PTZ and all-in-one conference cameras</h3>
+                <p>Conference cameras provide video for hybrid meetings, presentations and distance collaboration. PTZ cameras allow pan, tilt and zoom control to frame participants across a room, while all-in-one video bars combine a camera, microphones and speakers in a compact unit for suitable smaller spaces. Selection should consider room size, seating distance, field of view, resolution, speaker tracking features and compatibility with the meeting platform and connected display.</p>
+                <h3 className="product-feature-title">Interactive panels and displays</h3>
+                <p>Interactive flat panels support touch-based presentation, annotation, whiteboarding and collaborative review. Screen size, resolution, touch capability, anti-glare performance, connectivity and mounting arrangement should be selected for the room and expected number of participants. Wall-mounted and mobile-trolley installations have different requirements for structure, power and data access.</p>
+                <h3 className="product-feature-title">Digital podiums</h3>
+                <p>Digital podiums bring presentation controls and AV connections together at the speaker position. Depending on the configuration, a podium may include a display, gooseneck microphone, confidence monitor, connectivity panel and controls for the room's presentation equipment. Fixed and mobile podiums should be planned around stage layout, presenter movement, cable routing and the equipment that needs to connect.</p>
+                <h3 className="product-feature-title">Conference room audio systems</h3>
+                <p>Clear speech is essential for both in-room and remote participants. Audio systems may use table microphones, ceiling microphones, speakerphones, loudspeakers, amplifiers and digital signal processing (DSP), depending on room size and meeting format. Microphone pickup, acoustic conditions, loudspeaker coverage, echo cancellation and feedback control should be considered as part of the overall room design.</p>
+              </section>
+              <section className="product-page-block">
+                <h2 className="product-page-h2">Conference room solution brands</h2>
+                <p>RAB INDIA works with conference and collaboration brands including Logitech, People Link and Polycom. The appropriate product and configuration depend on room size, platform compatibility, connectivity, required features, project specification and product availability. Specific model capabilities should be confirmed against the manufacturer's current documentation.</p>
+              </section>
+              <section className="product-page-block">
+                <h2 className="product-page-h2">Design, installation and commissioning</h2>
+                <p>A conference-room project may include a site review, room and seating assessment, equipment selection, display and camera positioning, microphone and loudspeaker planning, cable containment, mounting, configuration, integration, testing, commissioning and user orientation. Where required, the AV system can be coordinated with the room's network, power and furniture layouts.</p>
+                <p>To help scope a requirement, share the room dimensions, seating capacity, floor plan or photographs, preferred meeting platform, display size expectations, presentation needs and whether the room is used for hybrid meetings, training or lectures. Existing equipment and any requirement for multiple rooms should also be identified before finalising the equipment list.</p>
+              </section>
+              <section className="product-page-block">
+                <h2 className="product-page-h2">Frequently asked questions about conference room solutions</h2>
+                <h3 className="product-feature-title">What equipment is required for a hybrid meeting room?</h3>
+                <p>A typical room may need a camera, display, microphones, loudspeakers and a compatible meeting computer or appliance. The exact setup depends on room size, seating arrangement, meeting platform and the way participants share content.</p>
+                <h3 className="product-feature-title">What is the difference between a PTZ camera and a video bar?</h3>
+                <p>A PTZ camera can be remotely panned, tilted and zoomed to frame different parts of a room. A video bar generally combines a fixed or digitally controlled camera with microphones and speakers in one device. The choice depends on room size, seating and required camera coverage.</p>
+                <h3 className="product-feature-title">How do I choose the right interactive panel size?</h3>
+                <p>Panel size should be based on the farthest viewing distance, room layout, content type and number of participants. A room assessment helps determine whether one display is sufficient and where it should be mounted.</p>
+                <h3 className="product-feature-title">Can existing conference room equipment be upgraded?</h3>
+                <p>Existing displays, cameras, microphones, speakers and cabling can be assessed for reuse. Compatibility, condition, performance and integration requirements should be checked before deciding which components to retain or replace.</p>
+              </section>
+              <section className="product-page-block">
+                <h2 className="product-page-h2">Discuss your conference room requirement</h2>
+                <p>Contact RAB INDIA to discuss PTZ conference cameras, interactive panels, digital podiums and conference room audio. Share your room layout and collaboration needs so the equipment and implementation scope can be planned around the way your team meets.</p>
+              </section>
+            </>
+          ) : null}
+
           <div className="product-page-actions">
             <Link to={{ pathname: "/", hash: "contact" }} className="button button-primary">
               Request a quote
