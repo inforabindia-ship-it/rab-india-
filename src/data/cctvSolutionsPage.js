@@ -59,7 +59,7 @@ export const CCTV_INDUSTRIES = [
 /** Local deployment links — mix of city pages and CCTV intent landings where they exist. */
 export const CCTV_SERVICE_AREAS = [
   {
-    label: "CCTV installation in Baddi",
+    label: "CCTV dealer in Baddi",
     to: "/cctv-installation-baddi",
     note: "Industrial belt — plants, warehouses, and logistics gates"
   },
