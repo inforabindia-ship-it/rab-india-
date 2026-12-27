@@ -157,7 +157,7 @@ export default function CctvLocalLandingPage() {
                 Call +91 7814421210
               </a>
               <a className="button button-secondary" href="mailto:info@rabindia.co.in">
-                Email info@rabindia.co.in
+                Email: info@rabindia.co.in
               </a>
             </div>
           </section>
