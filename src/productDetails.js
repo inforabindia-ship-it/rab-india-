@@ -242,14 +242,14 @@ export const productDetails = {
         image: accessSpecDfmd,
         alt: "Walk-through and hand-held metal detectors",
         text:
-          "Door-frame metal detectors and handheld wands help screen visitors and staff where policy requires, with layout guidance for queueing and throughput."
+          "Door-frame metal detectors (DFMDs) provide a walk-through screening point at controlled entrances, while handheld metal detectors support secondary checks by trained security personnel. Selection should consider the expected visitor flow, available entrance width, sensitivity settings, alarm indication, site environment and the screening procedure adopted by the organisation. RAB INDIA can help plan the screening point, operator position, queue space and power provision around the entrance layout."
       },
       {
         label: "Baggage scanner",
         image: accessSpecBaggageScanner,
         alt: "X-ray baggage scanner for security screening",
         text:
-          "X-ray baggage scanners help inspect bags and parcels at lobbies, logistics gates, and critical entrances — with operator workstations for clear imaging and faster clearance when throughput matters."
+          "X-ray baggage scanners support the inspection of bags, parcels and personal belongings at reception areas, office entrances, industrial gates and other controlled access points. The selection should match the size of items being screened, conveyor requirements, expected throughput, available installation space and operator workstation arrangement. RAB INDIA can coordinate the scanner position, approach and exit space, operator desk and power requirements with the overall security checkpoint layout."
       },
       {
         label: "Guard patrol system",
@@ -273,7 +273,43 @@ export const productDetails = {
           "A central application ties devices together for shifts, leave, exports, and alerts — so administrators can manage attendance data without juggling disconnected tools."
       }
     ],
-    sections: []
+    sections: [
+      {
+        heading: "Security screening at entrances",
+        items: [
+          "A security screening checkpoint should be planned around the site's entry policy, visitor and staff volumes, available floor area and the sequence of checks required before entry is permitted.",
+          "Walk-through metal detectors, handheld metal detectors and X-ray baggage scanners serve different screening roles. Their placement should allow clear movement, suitable operator visibility and space for any secondary inspection process defined by the site.",
+          "The screening arrangement should consider queue formation, accessible circulation, emergency egress, nearby reception or access-control points and the separation of screened and unscreened movement.",
+          "Equipment settings, alarm interpretation and secondary-check procedures should be established by the organisation and carried out by trained, authorised personnel."
+        ]
+      },
+      {
+        heading: "Walk-through and handheld metal detectors",
+        items: [
+          "Walk-through metal detectors are commonly positioned at controlled entrances where people pass through a defined screening point. The required passage width, expected throughput, installation environment and operating procedure should guide equipment selection.",
+          "Handheld metal detectors can be used by trained personnel for secondary screening when required by the site's security procedure. They complement, rather than replace, the checkpoint's approved screening process.",
+          "Before installation, review the entrance layout, available power, floor condition, nearby equipment and the space needed for operators and people waiting to be screened."
+        ]
+      },
+      {
+        heading: "X-ray baggage scanner planning",
+        items: [
+          "Baggage scanner selection should account for the dimensions and type of items expected, conveyor arrangement, tunnel opening, throughput needs and available installation space.",
+          "The operator workstation should provide a practical view of the equipment and a suitable working position. Infeed and outfeed arrangements should allow bags to be handled without obstructing circulation or emergency routes.",
+          "Site planning should include the scanner's power and environmental requirements, maintenance access, operator training and the organisation's procedures for responding to alarms or suspicious items."
+        ]
+      },
+      {
+        heading: "Frequently asked questions about security screening systems",
+        items: [
+          "What is the difference between a walk-through and a handheld metal detector? A walk-through detector provides a screening passage at an entrance, while a handheld detector is used by trained personnel for closer secondary checks under the site's procedure.",
+          "Where are X-ray baggage scanners used? They are used at selected controlled entrances such as offices, industrial facilities, institutions and other premises where baggage or parcel screening is part of the security policy.",
+          "How do I select a baggage scanner? Consider the size of items to be screened, expected throughput, conveyor and tunnel requirements, installation space, operator arrangement and the site's operating procedure.",
+          "Can metal detectors and baggage scanners be integrated into one entrance checkpoint? Yes. Their layout can be coordinated as part of a single screening checkpoint, with circulation, operator positions and access-control sequence planned together.",
+          "Does RAB INDIA support installation and commissioning? RAB INDIA can assist with equipment selection, supply, installation coordination, commissioning and user orientation, with the scope confirmed against the site and project requirements."
+        ]
+      }
+    ]
   },
   conference: {
     title: "Conference Room Solution",
