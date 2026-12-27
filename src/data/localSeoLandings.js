@@ -234,12 +234,12 @@ export const LOCAL_SEO_LANDINGS = [
     route: "metal-detectors-chandigarh",
     serviceSlug: "metal-detectors",
     locationSlug: "chandigarh",
-    metaTitle: "Metal Detector Supplier in Chandigarh | RAB INDIA",
+    metaTitle: "Metal Detector Supplier in Chandigarh | Walk-Through & Handheld – RAB INDIA",
     metaDescription:
-      "Walk-through and handheld metal detection for Chandigarh institutions and industrial checkpoints—queue geometry, sensitivity targets, and operator training included. +91 7814421210.",
-    h1: "Metal detection programs for Chandigarh checkpoints",
+      "Looking for a metal detector supplier in Chandigarh? RAB INDIA supplies walk-through and handheld metal detectors for institutions, offices, and industrial checkpoints, with selection and deployment support.",
+    h1: "Metal detector supplier in Chandigarh for institutions and industrial sites",
     lead:
-      "Screening fails when sensitivity goals fight throughput. We design queue geometry and device classes for your visitor peaks, then train operators on consistent calibration habits.",
+      "RAB INDIA supplies walk-through and handheld metal detectors for organisations in Chandigarh. We help assess the entry-point layout, expected visitor flow, screening procedure, and equipment requirements, with installation coordination and operator handover planned around the site.";
     sections: [
       {
         title: "Select the screening equipment for the entry point",
@@ -258,6 +258,14 @@ export const LOCAL_SEO_LANDINGS = [
       }
     ],
     faqs: [
+      {
+        q: "Are you a metal detector supplier in Chandigarh?",
+        a: "RAB INDIA supplies walk-through and handheld metal detectors for institutional, commercial, and industrial entry points. Equipment selection depends on the screening process, visitor flow, and available space."
+      },
+      {
+        q: "Do you provide walk-through and handheld metal detectors?",
+        a: "Yes. Walk-through units are used for designated screening lanes, while handheld detectors can support secondary checks. The suitable combination depends on the organisation's security procedure."
+      },
       {
         q: "What is the difference between a walk-through and handheld metal detector?",
         a: "A walk-through detector is used to screen people passing through a designated lane. A handheld detector is commonly used for secondary or targeted checks. The required combination depends on the site's screening procedure."
