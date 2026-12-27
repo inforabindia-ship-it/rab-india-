@@ -239,7 +239,7 @@ export const LOCAL_SEO_LANDINGS = [
       "Looking for a metal detector supplier in Chandigarh? RAB INDIA supplies walk-through and handheld metal detectors for institutions, offices, and industrial checkpoints, with selection and deployment support.",
     h1: "Metal detector supplier in Chandigarh for institutions and industrial sites",
     lead:
-      "RAB INDIA supplies walk-through and handheld metal detectors for organisations in Chandigarh. We help assess the entry-point layout, expected visitor flow, screening procedure, and equipment requirements, with installation coordination and operator handover planned around the site.";
+      "RAB INDIA supplies walk-through and handheld metal detectors for organisations in Chandigarh. We help assess the entry-point layout, expected visitor flow, screening procedure, and equipment requirements, with installation coordination and operator handover planned around the site.",
     sections: [
       {
         title: "Select the screening equipment for the entry point",
