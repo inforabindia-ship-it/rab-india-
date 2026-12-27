@@ -404,21 +404,50 @@ export const productDetails = {
       "LED / buzzer status, emergency and fire inputs, BMS or AHU hooks",
       "Site-configurable matrices, timed release, and supervised override"
     ],
-    sections: [
+sections: [
       {
-        heading: "Safety and compliance",
+        heading: "How a door interlocking system works",
         items: [
-          "Emergency release and fire strategies defined with your authority having jurisdiction",
-          "Clear indication of normal, waiting, fault, and override states at the opening",
-          "Testing and witness documentation for validation-driven environments"
+          "An interlock controller checks the status of the doors in a defined group and releases the permitted door according to the approved sequence. The controller uses door-position contacts and the configured access or request inputs to prevent conflicting openings.",
+          "A typical arrangement includes a logic controller, electromagnetic locks or electric strikes, door-position sensors, request-to-exit or access-control inputs, status LEDs, audible indicators and a suitable power supply. The exact combination depends on the door hardware and operating sequence.",
+          "The interlock logic should be documented as a door-by-door matrix before installation. This defines which doors may release together, which must remain secured and how normal, fault and emergency states are indicated."
         ]
       },
       {
-        heading: "Delivery focus",
+        heading: "Applications in cleanrooms and controlled environments",
         items: [
-          "Traffic and pressure-balance review before final interlock table sign-off",
-          "Coordinated cable containment with access, CCTV, and cleanroom finishes",
-          "Operator training on everyday use and what to do when a door refuses release"
+          "Pharmaceutical and biotechnology facilities use interlocked airlocks and change rooms to manage personnel and material movement between areas with different cleanliness classifications.",
+          "Laboratories and healthcare facilities may use controlled vestibules to coordinate access between rooms, corridors and restricted zones.",
+          "Industrial and process facilities can use interlocking where a defined sequence of doors is required for operational control, access management or environmental separation.",
+          "Door sequencing alone does not establish room pressure or cleanliness performance. HVAC design, pressure monitoring, door sealing and the facility's operating procedures must be coordinated separately."
+        ]
+      },
+      {
+        heading: "Planning the right interlock configuration",
+        items: [
+          "Confirm the number of doors in each group, door swing, frame and leaf material, lock type, available power and cable routes before selecting controller capacity.",
+          "Define normal entry and exit routes, authorised access methods, request-to-exit arrangements, door-open time limits and the response to a forced or held-open door.",
+          "Identify required interfaces with access control, fire alarm, emergency release, building management system (BMS) or air-handling unit (AHU) controls. Interface behaviour must be agreed with the responsible fire and life-safety professionals.",
+          "For multi-door airlocks, prepare and approve an interlock matrix that records each permitted and prohibited door combination, including how the system behaves during power loss and equipment faults."
+        ]
+      },
+      {
+        heading: "Installation, testing and handover",
+        items: [
+          "Project delivery can include site assessment, door and hardware review, controller and device selection, coordinated cabling, installation, configuration and commissioning.",
+          "Testing should verify each approved door sequence, door-position feedback, access input, alarm indication, timed release and the agreed emergency and fire interface behaviour.",
+          "Handover should include the approved interlock matrix, controller settings, test records, operating instructions and maintenance guidance so facility teams can understand normal operation and fault indications.",
+          "Emergency egress and fire-alarm response must follow the approved life-safety design and applicable regulations. Interlocking must never obstruct a required escape route or rely on an unauthorised override."
+        ]
+      },
+      {
+        heading: "Frequently asked questions about door interlocking systems",
+        items: [
+          "What is a door interlocking system? It is a controlled arrangement in which a group of doors is sequenced so that a permitted door can be released while other doors in the defined group remain in the required state.",
+          "Where are door interlocking systems used? Common applications include pharmaceutical cleanrooms, laboratories, healthcare areas, controlled production spaces and airlocks where access sequence or environmental separation is important.",
+          "How many doors can be connected to one interlock controller? The supported number depends on the controller and project configuration. RAB INDIA can assess requirements for two-door, multi-door and larger interlock groups against the selected equipment.",
+          "Can a door interlock connect with access control or a fire alarm? Interfaces can be included where required, but the sequence and emergency response must be designed and approved with the relevant access-control and fire-safety stakeholders.",
+          "What information is needed for a quotation? Share the floor plan, number of doors, door types, room classifications or operating requirements, access method, existing fire and access-control interfaces, and any BMS or AHU coordination requirements."
         ]
       }
     ]
