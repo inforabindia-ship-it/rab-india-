@@ -15,7 +15,7 @@ export const CCTV_LOCAL_LANDINGS = [
       "Looking for a CCTV dealer in Baddi? RAB INDIA supplies CCTV cameras and recording equipment for factories, warehouses, and commercial sites, with product selection, installation, and service support across Baddi, Nalagarh, and Barotiwala.",
     h1: "CCTV dealer in Baddi for factories, warehouses, and commercial sites",
     heroLead:
-      "RAB INDIA is a CCTV dealer and supplier serving factories, warehouses, and commercial properties in Baddi. We help select suitable CCTV cameras and recording equipment from brands including Hikvision, CP Plus, Honeywell, and Panasonic, based on site coverage, lighting, and recording needs. We also support structured installation, NVR/DVR sizing, commissioning, and service planning.";
+      "RAB INDIA is a CCTV dealer and supplier serving factories, warehouses, and commercial properties in Baddi. We help select suitable CCTV cameras and recording equipment from brands including Hikvision, CP Plus, Honeywell, and Panasonic, based on site coverage, lighting, and recording needs. We also support structured installation, NVR/DVR sizing, commissioning, and service planning.",
     eyebrow: "Baddi industrial belt · CCTV",
     breadcrumbLabel: "CCTV in Baddi",
     whyTitle: "Why plants in Baddi choose RAB INDIA",
