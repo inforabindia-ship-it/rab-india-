@@ -80,12 +80,12 @@ export const LOCAL_SEO_LANDINGS = [
     route: "biometric-attendance-mohali",
     serviceSlug: "biometric-attendance-machine",
     locationSlug: "mohali",
-    metaTitle: "Biometric Attendance System in Mohali | RAB INDIA",
+    metaTitle: "Biometric Attendance Machine Supplier in Mohali | RAB INDIA",
     metaDescription:
-      "Biometric attendance and access terminals for Mohali IT parks and plants—throughput-aware gate design, export-friendly logs, and AMC thinking from day one. Phone +91 7814421210.",
-    h1: "Biometric attendance systems for Mohali workplaces",
+      "Looking for a biometric attendance machine supplier in Mohali? RAB INDIA supplies fingerprint, face-recognition and card-based attendance systems for offices, IT parks and industrial workplaces, with selection and setup support.",
+    h1: "Biometric attendance machine supplier in Mohali for offices and industries",
     lead:
-      "Shift change bottlenecks are expensive. We choose modalities and reader counts after observing peak ingress, then align exports with payroll expectations so disputes drop instead of rising after go-live.",
+      "RAB INDIA supplies biometric attendance machines for offices, IT parks, factories and other workplaces in Mohali. We help shortlist fingerprint, face-recognition and card-based terminals from brands including eSSL, Realtime, Mantra, Secureye, Hikvision and ZKTeco, based on user count, shift patterns and reporting requirements.";
     sections: [
       {
         title: "Plan for peak shift movement, not average daily attendance",
@@ -104,6 +104,14 @@ export const LOCAL_SEO_LANDINGS = [
       }
     ],
     faqs: [
+      {
+        q: "Are you a biometric attendance machine supplier in Mohali?",
+        a: "Yes. RAB INDIA supplies biometric attendance machines for offices, IT parks, factories and commercial workplaces in Mohali. We help shortlist equipment based on user count, shift patterns and attendance reporting requirements."
+      },
+      {
+        q: "Which brands of biometric attendance machines can I enquire about?",
+        a: "You can enquire about products from eSSL, Realtime, Mantra, Secureye, Hikvision and ZKTeco. Suitable models depend on the required features, user capacity and site conditions."
+      },
       {
         q: "Which biometric attendance machine is best for factories?",
         a: "There is no single best model for every factory. Selection depends on the number of users, peak entry rate, working conditions, authentication preference, and the attendance software or payroll process. We recommend shortlisting after reviewing these requirements."
