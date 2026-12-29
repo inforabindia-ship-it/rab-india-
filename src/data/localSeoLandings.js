@@ -85,7 +85,7 @@ export const LOCAL_SEO_LANDINGS = [
       "Looking for a biometric attendance machine supplier in Mohali? RAB INDIA supplies fingerprint, face-recognition and card-based attendance systems for offices, IT parks and industrial workplaces, with selection and setup support.",
     h1: "Biometric attendance machine supplier in Mohali for offices and industries",
     lead:
-      "RAB INDIA supplies biometric attendance machines for offices, IT parks, factories and other workplaces in Mohali. We help shortlist fingerprint, face-recognition and card-based terminals from brands including eSSL, Realtime, Mantra, Secureye, Hikvision and ZKTeco, based on user count, shift patterns and reporting requirements.";
+      "RAB INDIA supplies biometric attendance machines for offices, IT parks, factories and other workplaces in Mohali. We help shortlist fingerprint, face-recognition and card-based terminals from brands including eSSL, Realtime, Mantra, Secureye, Hikvision and ZKTeco, based on user count, shift patterns and reporting requirements.",
     sections: [
       {
         title: "Plan for peak shift movement, not average daily attendance",
