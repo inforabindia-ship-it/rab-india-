@@ -51,9 +51,9 @@ const testimonials = [
   }
 ];
 
-const ABOUT_TITLE = "About RAB INDIA — Industrial Security & IT Company";
+const ABOUT_TITLE = "About RAB INDIA | Industrial Security & IT Solutions";
 const ABOUT_DESCRIPTION =
-  "Learn how RAB INDIA delivers industrial CCTV, access control, weighing, telecom, networking, and fire monitoring with structured installation, documentation, and long-term support from Baddi across North India.";
+  "Learn about RAB INDIA, an industrial security and IT solutions provider delivering CCTV, access control, networking, telecom, fire systems and weighing solutions.";
 
 export default function About() {
   const pathname = "/about";
